@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T05:29:00+09:00",
+ "updated_at": "2026-12-20T08:24:38+09:00",
  "method": "ai",
  "post_count": 400,
  "sources": [
@@ -24,8 +24,8 @@
   {
    "key": "ruliweb",
    "name": "루리웹",
-   "status": "16개",
-   "state": "ok"
+   "status": "사이트 접속 실패(ConnectTimeout), 건너뜀",
+   "state": "error"
   },
   {
    "key": "natepann",
@@ -48,8 +48,8 @@
   {
    "key": "ppomppu",
    "name": "뽐뿌",
-   "status": "9개",
-   "state": "ok"
+   "status": "글 링크를 찾지 못함 (post_pattern 확인 필요)",
+   "state": "error"
   },
   {
    "key": "bobaedream",
@@ -66,8 +66,8 @@
   {
    "key": "daumnews",
    "name": "다음뉴스",
-   "status": "robots.txt가 막고 있어 건너뜀",
-   "state": "blocked"
+   "status": "사이트 접속 실패(ConnectTimeout), 건너뜀",
+   "state": "error"
   },
   {
    "key": "youtube",
@@ -78,9 +78,9 @@
  ],
  "issues": [
   {
-   "headline": "영화 '어벤져스: 둠스데이' 각종 평과 후기 화제",
-   "summary": "개봉을 앞둔 영화 '어벤져스: 둠스데이'와 관련된 스포일러 리뷰, 떡밥 정리 및 관람 후기들이 커뮤니티와 유튜브에서 주목받고 있다.",
-   "why": "기대작의 개봉 소식과 함께 다양한 해석과 반응이 쏟아지고 있기 때문에",
+   "headline": "영화 어벤져스: 둠스데이 개봉 후 평단 혹평과 관람객 반응",
+   "summary": "영화 어벤져스: 둠스데이가 개봉한 가운데, 완성도에 대한 혹평과 함께 확장판 논의 및 관람객들의 다양한 해석과 반응이 이어지고 있다.",
+   "why": "대전작 영화의 새로운 시리즈로 개봉 초기부터 관객과 평단 사이에 뜨거운 논쟁거리가 되고 있기 때문에",
    "category": "문화·연예",
    "hot": true,
    "communities": [
@@ -88,8 +88,8 @@
      "key": "dcinside",
      "name": "디시",
      "count": 4,
-     "framing": "관련 짤막한 요약과 감상들이 올라옴",
-     "tone": "mixed",
+     "framing": "영화의 완성도와 빌런의 설정에 대해 다양한 해석과 비판이 교차하고 있다.",
+     "tone": "cold",
      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491542&_dcbest=1",
      "comment_count": null
     },
@@ -97,7 +97,7 @@
      "key": "ppomppu",
      "name": "뽐뿌",
      "count": 2,
-     "framing": "영화 관련 소식과 확장판 논의 등이 언급됨",
+     "framing": "혹평에 따른 확장판 논의 소식과 관람 후기들이 공유되고 있다.",
      "tone": "mixed",
      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92799",
      "comment_count": null
@@ -106,8 +106,8 @@
      "key": "ruliweb",
      "name": "루리웹",
      "count": 2,
-     "framing": "관람 후기와 반응들이 공유되고 있음",
-     "tone": "mixed",
+     "framing": "",
+     "tone": "",
      "url": "https://bbs.ruliweb.com/best/board/300143/read/77779307",
      "comment_count": null
     },
@@ -115,10 +115,10 @@
      "key": "youtube",
      "name": "유튜브",
      "count": 3,
-     "framing": "영화의 상세한 리뷰와 떡밥을 분석하는 영상들이 올라오고 있음",
-     "tone": "good",
+     "framing": "스포일러 리뷰와 떡밥 정리 등 상세한 분석 영상이 다수 올라왔다.",
+     "tone": "mixed",
      "url": "https://www.youtube.com/watch?v=4dSnwp8xnGs",
-     "comment_count": 12320
+     "comment_count": 12351
     }
    ],
    "posts": [
@@ -135,8 +135,8 @@
      "source_name": "디시"
     },
     {
-     "title": "[상갤] 둠스데이 작가실 단독 공개",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491514&_dcbest=1",
+     "title": "[상갤] [ 념글 요청 ] 둠 빠의 7년간 기다린 둠 후기",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491741&_dcbest=1",
      "source": "dcinside",
      "source_name": "디시"
     },
@@ -191,27 +191,27 @@
    ],
    "first_seen": "2026-12-17T08:13:36+09:00",
    "unverified": false,
-   "score": 71.26,
+   "score": 71.04,
    "id": "i0",
    "trend": {
     "series": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
      10,
      10,
      10,
      10,
      10,
      10,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
      11
     ],
-    "label": "상승",
-    "dir": "up",
-    "hours": "2일째 화제"
+    "label": "유지",
+    "dir": "flat",
+    "hours": "3일째 화제"
    },
    "thumb": {
     "id": "4dSnwp8xnGs",
@@ -222,17 +222,17 @@
    }
   },
   {
-   "headline": "사법부 및 정치권 현안 관련 공방 지속",
-   "summary": "조희대 대법원장 관련 시국선언과 정치권의 공방, 관련 집회 소식 등이 커뮤니티에서 활발히 다뤄지고 있다.",
-   "why": "사법부와 정치 현안을 둘러싸고 찬반 여론이 팽팽하게 맞서고 있기 때문에",
+   "headline": "사법부 판결 및 조희대 대법원장 관련 시국선언 논란",
+   "summary": "조희대 대법원장과 사법부의 입장을 둘러싸고 대학가 시국선언과 찬반 집회, 정치권의 공방이 이어지고 있다.",
+   "why": "사법부의 중립성과 최근 정치적 현안을 둘러싼 사회적 갈등이 팽팽하기 때문에",
    "category": "정치",
    "hot": true,
    "communities": [
     {
      "key": "bobaedream",
      "name": "보배드림",
-     "count": 10,
-     "framing": "사법부와 정치권 인사들에 대한 비판과 입장이 교차하고 있음",
+     "count": 4,
+     "framing": "사법부와 관련 인사의 거취 및 판결에 대한 비판적 시각이 주를 이룬다.",
      "tone": "cold",
      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056588",
      "comment_count": null
@@ -240,10 +240,10 @@
     {
      "key": "dcinside",
      "name": "디시",
-     "count": 2,
-     "framing": "관련 집회 현장과 정치적 사안에 대한 시각이 공유됨",
+     "count": 5,
+     "framing": "집회 현장 스케치와 정치권의 반응이 각 커뮤니티 성향에 따라 다르게 공유되고 있다.",
      "tone": "mixed",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491709&_dcbest=1",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491779&_dcbest=1",
      "comment_count": null
     }
    ],
@@ -255,26 +255,8 @@
      "source_name": "보배드림"
     },
     {
-     "title": "이재명에게 저주 퍼붓는 딴천지",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056604",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "학력위조 유시민도 장관되었구만 ㅎ",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056611",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
      "title": "헌법학자 \"조희대가 대법원전체를 대변하는것 아냐. 문제되는것..",
      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056606",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "판사가 날뛰면 나라가망함",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056614",
      "source": "bobaedream",
      "source_name": "보배드림"
     },
@@ -291,26 +273,14 @@
      "source_name": "보배드림"
     },
     {
-     "title": "반명수괴 정청래를 제명하라",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056598",
-     "source": "bobaedream",
-     "source_name": "보배드림"
+     "title": "[중갤] 박상수 페북업) 오늘 하루 & 시국선언 만민공동회",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491779&_dcbest=1",
+     "source": "dcinside",
+     "source_name": "디시"
     },
     {
-     "title": "삼권분립에 대한 헌법재판소의 2007년 판결문.",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056526",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "확실한 3권 분립",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056522",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "[기갤] 한동훈 SNS(시민들의 시국선언을 들으며)",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491709&_dcbest=1",
+     "title": "[더갤] ‘계엄때는 침묵’ MBC 아나운서들 집단 행동···조희대 탄핵 반대 샤라웃",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491749&_dcbest=1",
      "source": "dcinside",
      "source_name": "디시"
     },
@@ -319,31 +289,43 @@
      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491597&_dcbest=1",
      "source": "dcinside",
      "source_name": "디시"
+    },
+    {
+     "title": "[중갤] 한동훈 페북의 집회 사진",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491576&_dcbest=1",
+     "source": "dcinside",
+     "source_name": "디시"
+    },
+    {
+     "title": "한동훈 SNS(시민들의 시국선언을 들으며)",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491709",
+     "source": "dcinside",
+     "source_name": "디시"
     }
    ],
    "first_seen": "2026-12-19T22:04:59+09:00",
-   "unverified": false,
-   "score": 53.28,
+   "unverified": true,
+   "score": 43.64,
    "id": "i1",
    "trend": {
     "series": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
      8,
      8,
      8,
      8,
      8,
      8,
-     12
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     9
     ],
-    "label": "급상승",
-    "dir": "up",
-    "hours": "7시간째 화제"
+    "label": "유지",
+    "dir": "flat",
+    "hours": "10시간째 화제"
    },
    "thumb": {
     "id": "2mpHkbFuCSk",
@@ -354,9 +336,9 @@
    }
   },
   {
-   "headline": "그룹 르세라핌 일본 콘서트 좌석 규모 관련 논란",
-   "summary": "르세라핌의 일본 교세라돔 콘서트에서 일부 구역이 닫혔다는 소식과 관객석 관련 글들이 이어지고 있다.",
-   "why": "콘서트 규모와 관객 동원력에 대해 여러 이야기가 오가고 있기 때문에",
+   "headline": "지드래곤 연락처를 지웠다는 정형돈 관련 일화 화제",
+   "summary": "과거 예능 프로그램 등에서 인연을 맺었던 방송인 정형돈이 지드래곤의 연락처를 삭제했다고 언급한 내용이 여러 커뮤니티에서 주목받고 있다.",
+   "why": "과거 두 사람의 친분과 예능 속 인연을 기억하는 대중의 흥미를 끌었기 때문에",
    "category": "문화·연예",
    "hot": true,
    "communities": [
@@ -364,9 +346,95 @@
      "key": "dcinside",
      "name": "디시",
      "count": 1,
-     "framing": "콘서트 관람 후기와 관련 현장 상황이 언급됨",
+     "framing": "해당 발언 내용이 유머러스하게 소비되거나 공유되었다.",
      "tone": "mixed",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491584&_dcbest=1",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491582&_dcbest=1",
+     "comment_count": null
+    },
+    {
+     "key": "instiz",
+     "name": "인스티즈",
+     "count": 2,
+     "framing": "두 사람의 과거 일화와 영상 장면에 대한 관심이 이어졌다.",
+     "tone": "good",
+     "url": "https://www.instiz.net/pt/7937860",
+     "comment_count": null
+    },
+    {
+     "key": "theqoo",
+     "name": "더쿠",
+     "count": 1,
+     "framing": "관련 소식이 유머와 함께 소소한 화제로 다뤄졌다.",
+     "tone": "mixed",
+     "url": "https://theqoo.net/hot/4439600267",
+     "comment_count": null
+    }
+   ],
+   "posts": [
+    {
+     "title": "[싱갤] 싱글벙글 GD 전화번호를 지워버렸다는 정형돈.jpg",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491582&_dcbest=1",
+     "source": "dcinside",
+     "source_name": "디시"
+    },
+    {
+     "title": "실시간 정형돈 GD손절 영상 지드래곤 본인등판 ㄷㄷ",
+     "url": "https://www.instiz.net/pt/7937860",
+     "source": "instiz",
+     "source_name": "인스티즈"
+    },
+    {
+     "title": "지드래곤 연락처 삭제했다는 정형돈…jpg",
+     "url": "https://www.instiz.net/pt/7937777",
+     "source": "instiz",
+     "source_name": "인스티즈"
+    },
+    {
+     "title": "GD 전화번호 지워버린 정형돈",
+     "url": "https://theqoo.net/hot/4439600267",
+     "source": "theqoo",
+     "source_name": "더쿠"
+    }
+   ],
+   "first_seen": "2026-12-19T22:04:59+09:00",
+   "unverified": false,
+   "score": 40.92,
+   "id": "i2",
+   "trend": {
+    "series": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4
+    ],
+    "label": "화제 중",
+    "dir": "flat",
+    "hours": "10시간째 화제"
+   }
+  },
+  {
+   "headline": "르세라핌 일본 쿄세라돔 콘서트 관객석 축소 및 빈자리 논란",
+   "summary": "그룹 르세라핌의 일본 쿄세라돔 콘서트에서 일부 구역이 닫히거나 관객석이 많이 비어 있었다는 목격담과 리셀가 비교 글들이 이어지고 있다.",
+   "why": "인기 아이돌 그룹의 공연 규모와 티켓팅 성적에 대한 대중의 관심이 높기 때문에",
+   "category": "문화·연예",
+   "hot": true,
+   "communities": [
+    {
+     "key": "dcinside",
+     "name": "디시",
+     "count": 2,
+     "framing": "티켓 리셀 가격이나 현장 상황을 두고 여러 의견이 나오고 있다.",
+     "tone": "cold",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491727&_dcbest=1",
      "comment_count": null
     },
     {
@@ -382,13 +450,19 @@
      "key": "theqoo",
      "name": "더쿠",
      "count": 1,
-     "framing": "공연장 상황에 대한 목격담과 반응이 공유됨",
+     "framing": "콘서트 현장의 좌석 상황에 대한 목격담과 사실 여부가 교차하고 있다.",
      "tone": "mixed",
      "url": "https://theqoo.net/hot/4439783329",
      "comment_count": null
     }
    ],
    "posts": [
+    {
+     "title": "[한갤] 늊 vs 르세라핌 일본콘 리셀가 가격 비교..jpg",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491727&_dcbest=1",
+     "source": "dcinside",
+     "source_name": "디시"
+    },
     {
      "title": "[걸갤] 방금까지 르세라핌 교세라돔 콘 보다 나옴",
      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491584&_dcbest=1",
@@ -409,89 +483,89 @@
     }
    ],
    "first_seen": "2026-12-20T02:32:47+09:00",
-   "unverified": false,
-   "score": 38.2,
-   "id": "i2",
+   "unverified": true,
+   "score": 40.56,
+   "id": "i3",
    "trend": {
     "series": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
      3,
      3,
      3,
      3,
      3,
      3,
-     3
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4
     ],
-    "label": "유지",
-    "dir": "flat",
-    "hours": "2시간째 화제"
+    "label": "상승",
+    "dir": "up",
+    "hours": "5시간째 화제"
    }
   },
   {
-   "headline": "한미정상회담 결과 및 관련 언론 보도 주목",
-   "summary": "최근 진행된 한미정상회담의 내용과 기자의 질문, 회담 결과에 대한 요약과 평가가 이어지고 있다.",
-   "why": "외교 안보적 중요 사안에 대해 국민적 관심이 높기 때문에",
-   "category": "정치",
+   "headline": "성심당 빵 선물 갈등으로 번진 가족 간의 사연",
+   "summary": "어머니가 성심당에서 산 빵을 친구들에게 선물했다가 자식과 부모 사이에 서운함이 생겨 집안이 시끄러워졌다는 사연이 확산하고 있다.",
+   "why": "일상에서 흔히 겪을 수 있는 가족 간의 소소섭섭한 갈등에 공감하는 이들이 많기 때문에",
+   "category": "생활",
    "hot": true,
    "communities": [
-    {
-     "key": "bobaedream",
-     "name": "보배드림",
-     "count": 1,
-     "framing": "회담의 주요 내용을 요약하고 평가함",
-     "tone": "mixed",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056512",
-     "comment_count": null
-    },
     {
      "key": "dcinside",
      "name": "디시",
      "count": 1,
-     "framing": "회담 관련 내용을 찾아본 소감이 공유됨",
+     "framing": "사연의 내용이 흥미위주로 전달되며 다양한 댓글이 달렸다.",
      "tone": "mixed",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491474&_dcbest=1",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491588&_dcbest=1",
+     "comment_count": null
+    },
+    {
+     "key": "instiz",
+     "name": "인스티즈",
+     "count": 1,
+     "framing": "가족 사이의 입장에 대해 안타까움과 공감 섞인 반응이 나왔다.",
+     "tone": "mixed",
+     "url": "https://www.instiz.net/pt/7937922",
      "comment_count": null
     },
     {
      "key": "theqoo",
      "name": "더쿠",
      "count": 1,
-     "framing": "정상회담 중 나온 특정 발언과 질문이 조명됨",
-     "tone": "good",
-     "url": "https://theqoo.net/hot/4439558356",
+     "framing": "가족 간의 감정싸움에 대해 누리꾼들의 갑론을박이 이어졌다.",
+     "tone": "mixed",
+     "url": "https://theqoo.net/hot/4439514992",
      "comment_count": null
     }
    ],
    "posts": [
     {
-     "title": "한미정상회담 요약",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056512",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "[더갤] 오늘 한미회담 관련해서 찾아보다가 발견한건데 엌ㅋㅋㅋㅋㅋ",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491474&_dcbest=1",
+     "title": "[싱갤] 훌쩍훌쩍 성심당 빵때문에 집안 뒤집어진 사연",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491588&_dcbest=1",
      "source": "dcinside",
      "source_name": "디시"
     },
     {
-     "title": "신의 한 수였다는 오늘자 한미정상회담 한국 기자의 질문.jpg",
-     "url": "https://theqoo.net/hot/4439558356",
+     "title": "💥현재 난리난 동생 성심당 전부 친구들 준 엄마..JPG",
+     "url": "https://www.instiz.net/pt/7937922",
+     "source": "instiz",
+     "source_name": "인스티즈"
+    },
+    {
+     "title": "동생이 엄마가 성심당 빵 친구들 줬다고 화내서 엄마 우시고 아빠 화나고 난리났다 진짜",
+     "url": "https://theqoo.net/hot/4439514992",
      "source": "theqoo",
      "source_name": "더쿠"
     }
    ],
-   "first_seen": "2026-12-19T22:04:59+09:00",
+   "first_seen": "2026-12-19T15:53:28+09:00",
    "unverified": false,
-   "score": 37.74,
-   "id": "i3",
+   "score": 38.18,
+   "id": "i4",
    "trend": {
     "series": [
      0,
@@ -510,7 +584,7 @@
     ],
     "label": "화제 중",
     "dir": "flat",
-    "hours": "7시간째 화제"
+    "hours": "16시간째 화제"
    }
   }
  ],
@@ -520,91 +594,91 @@
    "name": "디시",
    "items": [
     {
-     "title": "[싱갤] 얼탱얼탱 현역 군인이 가방에 키링 달고 다니는 게 불만인 사람",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491721&_dcbest=1",
-     "easy": "군인이 가방에 열쇠고리를 달고 다니는 것에 대한 생각",
-     "category": "사회",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "[싱갤] 화장실에서 개역겨운거 원탑",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491719&_dcbest=1",
-     "easy": "화장실에서 겪는 불쾌한 상황",
-     "category": "생활",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "[국갤] mbc 선택적 클로징 멘트 조현용 나무위키 근황",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491717&_dcbest=1",
-     "easy": "MBC 조현용 기자의 최근 나무위키 내용",
-     "category": "사회",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "[미갤] [단독] 이재명, 친중. 친북 강금실 국정원장 임명",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491715&_dcbest=1",
-     "easy": "이재명 대표와 강금실 국정원장 임명 관련 주장",
+     "title": "[부갤] 진심으로 갤주 일 잘하지 않냐?",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491791&_dcbest=1",
+     "easy": "정치 관련 인물의 업무 능력 평가",
      "category": "정치",
      "issue_id": null,
      "hot": false,
      "comment_count": null
     },
     {
-     "title": "[더갤] 영포티 이긴 뉴86",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491713&_dcbest=1",
-     "easy": "세대 갈등과 정치 성향 변화에 대한 이야기",
-     "category": "정치",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "[싱갤] 끄덕끄덕 알고 보니 호들갑이 아니었던 영화",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491711&_dcbest=1",
-     "easy": "실제로 보니 정말 대단했던 영화 평가",
+     "title": "[싱갤] 드론으로 촬영한 에베레스트",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491789&_dcbest=1",
+     "easy": "드론으로 촬영한 에베레스트산 풍경",
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
      "comment_count": null
     },
     {
-     "title": "[기갤] 한동훈 SNS(시민들의 시국선언을 들으며)",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491709&_dcbest=1",
-     "easy": "한동훈 정치인의 사회관계망서비스 글 내용",
+     "title": "[싱갤] 암울암울 1세계 선진국 지도 JPG",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491787&_dcbest=1",
+     "easy": "세계 선진국들의 암울한 현실을 담은 지도",
+     "category": "사회",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "[기갤] 영원한장난감 상구리",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491785&_dcbest=1",
+     "easy": "개인 관련 글",
+     "category": "사회",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "[싱갤] 포켓몬 화석 박물관",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491783&_dcbest=1",
+     "easy": "포켓몬 화석 박물관 전시 소개",
+     "category": "문화·연예",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "[와갤] 파인와인은 강원랜드다",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491781&_dcbest=1",
+     "easy": "와인 투자와 도박을 빗댄 이야기",
+     "category": "경제",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "[중갤] 박상수 페북업) 오늘 하루 & 시국선언 만민공동회",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491779&_dcbest=1",
+     "easy": "박상수 페이스북의 시국선언 관련 글",
      "category": "정치",
      "issue_id": "i1",
      "hot": true,
      "comment_count": null
     },
     {
-     "title": "[국갤] 좌파가 더 장대표에 대해서 잘아는구나",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491707&_dcbest=1",
-     "easy": "특정 정치인에 대한 정치 성향별 시각 차이",
-     "category": "정치",
+     "title": "[오갤] 요즘 광화문& 청계천 인기 진짜 많음 청계천은 3일만에 방문객 거의 50만",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491777&_dcbest=1",
+     "easy": "최근 광화문과 청계천의 많은 방문객",
+     "category": "사회",
      "issue_id": null,
      "hot": false,
      "comment_count": null
     },
     {
-     "title": "[승갤] 명조가 좆같은건 캐릭에 대한 애정이 없음(풀버전)",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491705&_dcbest=1",
-     "easy": "특정 게임의 캐릭터 애정 부족에 대한 불만",
-     "category": "IT·과학",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "[나갤] 배우 노재원이 선물한 텀블러(?)로 물 마신다는 구성환.gif",
-     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491703&_dcbest=1",
-     "easy": "개인 관련 글",
+     "title": "[카연] 행운과 불행은 종이 한끗 차이.manhwa",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491775&_dcbest=1",
+     "easy": "행운과 불행을 다룬 만화",
      "category": "문화·연예",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "[미갤] \"군이 선거 조작 전 과정을 기록했다.\" 중간선거, 지지않았다.",
+     "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491773&_dcbest=1",
+     "easy": "군이 선거 조작을 기록했다는 주장",
+     "category": "정치",
      "issue_id": null,
      "hot": false,
      "comment_count": null
@@ -627,9 +701,27 @@
    "name": "더쿠",
    "items": [
     {
+     "title": "사람마다 다른 라면에 계란 넣는 방법",
+     "url": "https://theqoo.net/hot/4439905693",
+     "easy": "사람마다 다른 라면 끓이는 법",
+     "category": "생활",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "tvN 20주년 행사에서 황민현 혼자 팬서비스하고 뒤돌아봤더니 다른 배우들:어머아이돌...",
+     "url": "https://theqoo.net/hot/4439882463",
+     "easy": "배우 황민현의 팬서비스와 동료들의 반응",
+     "category": "문화·연예",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
      "title": "이 사진 지금 다섯명째 동치미 같다고 하는데...",
      "url": "https://theqoo.net/hot/4439855514",
-     "easy": "동치미와 닮았다는 재미있는 사진 이야기",
+     "easy": "동치미와 닮았다는 화제의 사진",
      "category": "생활",
      "issue_id": null,
      "hot": false,
@@ -638,17 +730,17 @@
     {
      "title": "네페 41원",
      "url": "https://theqoo.net/hot/4439809389",
-     "easy": "네이버페이 관련 소소한 적립금 이야기",
-     "category": "생활",
+     "easy": "네이버페이 소액 적립 정보",
+     "category": "경제",
      "issue_id": null,
      "hot": false,
      "comment_count": null
     },
     {
-     "title": "27살인데 27~30부터 ㄹㅇ 느끼는점.jpg",
-     "url": "https://theqoo.net/hot/4439792974",
-     "easy": "20대 후반을 지나며 느끼는 솔직한 소회",
-     "category": "생활",
+     "title": "네이버페이12원+10원+10원+5원+5원+1원+1원+1원+1원+랜덤 눌러봐👆+🐶👋+10원+눌러눌러 보험랜덤👆+보험랜덤 하나더✌️+👀라이브미리보고8원받기",
+     "url": "https://theqoo.net/hot/4439805088",
+     "easy": "네이버페이 포인트 적립 방법 모음",
+     "category": "경제",
      "issue_id": null,
      "hot": false,
      "comment_count": null
@@ -656,16 +748,16 @@
     {
      "title": "오늘 일본 쿄세라돔 콘서트에서 3층 닫았다는 르세라핌",
      "url": "https://theqoo.net/hot/4439783329",
-     "easy": "일본 콘서트장에서 일부 좌석을 닫은 르세라핌",
+     "easy": "일본 콘서트에서 3층 좌석을 닫은 걸그룹",
      "category": "문화·연예",
-     "issue_id": "i2",
+     "issue_id": "i3",
      "hot": true,
      "comment_count": null
     },
     {
      "title": "아내가 차린 딸기 접시를 보고 실망한 남편",
      "url": "https://theqoo.net/hot/4439767425",
-     "easy": "아내가 준비한 딸기 접시에 실망한 남편의 이야기",
+     "easy": "아내가 차려준 딸기 접시에 실망한 남편",
      "category": "생활",
      "issue_id": null,
      "hot": false,
@@ -674,7 +766,7 @@
     {
      "title": "팬끼리 육탄전 벌였다는 어느 배우 팬미팅",
      "url": "https://theqoo.net/hot/4439761561",
-     "easy": "어느 배우 팬미팅에서 팬들 간 다툼이 벌어진 일",
+     "easy": "배우 팬미팅 현장에서 팬들 간의 다툼",
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
@@ -683,7 +775,7 @@
     {
      "title": "블라인드) 망한 아시아나 경력은 왜 적어 보내는 거예요? 안 궁금해요",
      "url": "https://theqoo.net/hot/4439759132",
-     "easy": "직장인 익명 앱에 올라온 아시아나 경력 관련 글",
+     "easy": "직장인 익명 커뮤니티의 경력 관련 고민",
      "category": "경제",
      "issue_id": null,
      "hot": false,
@@ -692,26 +784,8 @@
     {
      "title": "전라도 해외 ㅇㅈㄹ하는 놈들은 다 대한민국 영토 축소시키려는 간첩앞잡이들로 봐야한다고 생각함",
      "url": "https://theqoo.net/hot/4439746839",
-     "easy": "지역 갈등을 유발하는 표현에 대한 비판",
-     "category": "사회",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "와사비 없이 스시 챙겨오는 남편",
-     "url": "https://theqoo.net/hot/4439740895",
-     "easy": "고추냉이 없이 초밥을 싸 주는 남편 이야기",
-     "category": "생활",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "설탕대신 쓰는 감미료 이름 뭐더라?",
-     "url": "https://theqoo.net/hot/4439733617",
-     "easy": "설탕 대신 사용하는 대체 감미료 이름 찾기",
-     "category": "생활",
+     "easy": "전라도 관련 비하 발언에 대한 비판",
+     "category": "정치",
      "issue_id": null,
      "hot": false,
      "comment_count": null
@@ -724,101 +798,10 @@
   {
    "key": "ruliweb",
    "name": "루리웹",
-   "items": [
-    {
-     "title": "일본에 무슨 돈이 있어서 우크라이나에 5600억엔이나 지원하냐!.JPG",
-     "url": "https://bbs.ruliweb.com/best/board/300143/read/77780194",
-     "easy": "일본이 우크라이나에 거액을 지원하는 배경",
-     "category": "경제",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "‘꿈의 물질’ 상온 초전도체 문턱 넘었다…영하 3도서 구현",
-     "url": "https://bbs.ruliweb.com/best/board/300143/read/77780161",
-     "easy": "상온 초전도체 기술 구현에 한 걸음 다가감",
-     "category": "IT·과학",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "어묵탕으로 재미본 메가커피 근황.jpg",
-     "url": "https://bbs.ruliweb.com/best/board/300143/read/77779987",
-     "easy": "어묵탕 메뉴로 좋은 반응을 얻고 있는 메가커피 소식",
-     "category": "경제",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "일본, 우크라이나에 5600억엔 지원예정",
-     "url": "https://bbs.ruliweb.com/best/board/300143/read/77779942",
-     "easy": "일본의 우크라이나에 대한 5600억 엔 지원 계획",
-     "category": "경제",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "둠스데이에 20만원 태움 ㅋㅋㅋ",
-     "url": "https://bbs.ruliweb.com/best/board/300143/read/77779307",
-     "easy": "영화 어벤져스 관람에 20만 원을 쓴 사연",
-     "category": "문화·연예",
-     "issue_id": "i0",
-     "hot": true,
-     "comment_count": null
-    },
-    {
-     "title": "해외 역덕 사이에서 은근 인기있는 '이순신vs넬슨'.jpg",
-     "url": "https://bbs.ruliweb.com/best/board/300143/read/77779830",
-     "easy": "해외 역사 팬들 사이의 이순신과 넬슨 비교",
-     "category": "문화·연예",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "서로 놀란다는 단어.jpg",
-     "url": "https://bbs.ruliweb.com/best/board/300143/read/77779663",
-     "easy": "서로 뜻을 오해하여 놀라게 되는 단어",
-     "category": "생활",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "KF 21원가 산정 완료. 기존보다 15% 줄어들어",
-     "url": "https://bbs.ruliweb.com/best/board/300143/read/77779581",
-     "easy": "국산 전투기 원가 산정이 낮아졌다는 소식",
-     "category": "IT·과학",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "흡연자들은 모르는 냄새",
-     "url": "https://bbs.ruliweb.com/best/board/300143/read/77779493",
-     "easy": "흡연자들은 본인이 잘 모르는 담배 냄새",
-     "category": "생활",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "인방) 스트리머들 하나둘씩 다시보기 내리네",
-     "url": "https://bbs.ruliweb.com/best/board/300143/read/77779282",
-     "easy": "인터넷 방송인들이 다시보기 영상을 내리는 이유",
-     "category": "문화·연예",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    }
-   ],
+   "items": [],
    "list_url": "https://bbs.ruliweb.com/best/humor",
-   "state": "ok",
-   "status": "16개"
+   "state": "error",
+   "status": "사이트 접속 실패(ConnectTimeout), 건너뜀"
   },
   {
    "key": "natepann",
@@ -841,9 +824,27 @@
    "name": "인스티즈",
    "items": [
     {
+     "title": "나이들면 외모적으로 진짜 차이난다는 부분",
+     "url": "https://www.instiz.net/pt/7938027",
+     "easy": "나이가 들면서 외모에서 나타나는 차이",
+     "category": "생활",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "신생아들이 썼던거 강아지들이 쓰면 기분나빠?",
+     "url": "https://www.instiz.net/pt/7938028",
+     "easy": "아기가 쓰던 물건을 강아지가 써도 될까",
+     "category": "생활",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
      "title": "태연이 열애설 뒤 집순이가 될 수밖에 없었던 12년 타임라인.jpg",
      "url": "https://www.instiz.net/pt/7937968",
-     "easy": "가수 태연의 열애설 이후 생활 변화 과정",
+     "easy": "가수 태연의 열애설 이후 생활 변화",
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
@@ -852,7 +853,7 @@
     {
      "title": "네일 안 하는 애들은 진짜 돈 아끼는 거임",
      "url": "https://www.instiz.net/pt/7937962",
-     "easy": "손톱 관리를 안 하면 실제로 돈이 절약된다는 의견",
+     "easy": "네일 관리를 안 하면 돈을 아끼는 이유",
      "category": "생활",
      "issue_id": null,
      "hot": false,
@@ -861,7 +862,7 @@
     {
      "title": "lg가 스맛폰 사업 접은 후 출시한 제품들",
      "url": "https://www.instiz.net/pt/7937917",
-     "easy": "엘지가 스마트폰 사업 철수 후 내놓은 제품들",
+     "easy": "LG전자가 스마트폰 사업 종료 후 내놓은 제품들",
      "category": "IT·과학",
      "issue_id": null,
      "hot": false,
@@ -870,8 +871,8 @@
     {
      "title": "40대 싱글은 진짜 없어 보인다",
      "url": "https://www.instiz.net/pt/7937942",
-     "easy": "40대 미혼에 대한 주위의 시선과 생각",
-     "category": "생활",
+     "easy": "40대 싱글에 대한 사회적 시선",
+     "category": "사회",
      "issue_id": null,
      "hot": false,
      "comment_count": null
@@ -879,7 +880,7 @@
     {
      "title": "치이카와 한국 일본 인기순위래",
      "url": "https://www.instiz.net/name_enter/101314320",
-     "easy": "인기 캐릭터 치이카와의 한국과 일본 내 인기 순위",
+     "easy": "인기 캐릭터 치이카와의 한일 인기 순위",
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
@@ -888,16 +889,16 @@
     {
      "title": "오늘자 심각하게 많이 비었다는 르세라핌 콘서트",
      "url": "https://www.instiz.net/pt/7937909",
-     "easy": "관람석이 많이 비었다고 화제가 된 아이돌 콘서트",
+     "easy": "관객석이 많이 비었다는 걸그룹 콘서트 현장",
      "category": "문화·연예",
-     "issue_id": "i2",
+     "issue_id": "i3",
      "hot": true,
      "comment_count": null
     },
     {
      "title": "💥아시아나에 대한 적개심이 상상이상인듯한 댄공..JPG",
      "url": "https://www.instiz.net/pt/7937938",
-     "easy": "대한항공과 아시아나항공 합병 관련 반응",
+     "easy": "대한항공의 아시아나항공에 대한 태도",
      "category": "경제",
      "issue_id": null,
      "hot": false,
@@ -906,25 +907,7 @@
     {
      "title": "논란이 된 KTX 유령좌석",
      "url": "https://www.instiz.net/pt/7937932",
-     "easy": "고속철도 예약 시스템의 유령좌석 논란",
-     "category": "생활",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "크리스마스 전 후로 많이 한다는 이별통보",
-     "url": "https://www.instiz.net/pt/7937903",
-     "easy": "크리스마스 전후로 이별 통보가 많다는 이야기",
-     "category": "생활",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "아 친구 정말 어이없어 ㅠ 기껏 게장 새우장 배불리 먹여놨더니",
-     "url": "https://www.instiz.net/pt/7937892",
-     "easy": "친구에게 맛있는 음식을 대접하고 황당했던 일",
+     "easy": "논란이 되고 있는 KTX 유령좌석 문제",
      "category": "생활",
      "issue_id": null,
      "hot": false,
@@ -938,97 +921,42 @@
   {
    "key": "ppomppu",
    "name": "뽐뿌",
+   "items": [],
+   "list_url": "https://www.ppomppu.co.kr/hot.php",
+   "state": "error",
+   "status": "글 링크를 찾지 못함 (post_pattern 확인 필요)"
+  },
+  {
+   "key": "bobaedream",
+   "name": "보배드림",
    "items": [
     {
-     "title": "둠스데이 루소감독 메세지 근황 ㄷ",
-     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92799",
-     "easy": "어벤져스 감독이 전한 최근 메시지",
-     "category": "문화·연예",
-     "issue_id": "i0",
-     "hot": true,
-     "comment_count": null
-    },
-    {
-     "title": "신형 싼타페 옵션 논란?",
-     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985284",
-     "easy": "신형 싼타페 자동차의 선택사양 관련 논란",
-     "category": "경제",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "테슬라 살바에 독3 사는 게 나은듯",
-     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985347",
-     "easy": "테슬라보다 독일 3사 자동차가 낫다는 의견",
-     "category": "경제",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "결국 생겼다 직원 전원이 AI인 곳",
-     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=469379",
-     "easy": "직원 전체가 인공지능으로 이루어진 곳 등장",
-     "category": "IT·과학",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "현대차와 중국차의 기술력차이",
-     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985334",
-     "easy": "현대자동차와 중국 자동차의 기술 수준 차이",
-     "category": "경제",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "큠 50억 호랭아 고마웠다",
-     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=baseball&no=702911",
-     "easy": "야구팀 키움과 관련된 50억 호랭이 이야기",
-     "category": "스포츠",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "대구 아파트 나시남 레전드 ㄷ",
-     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=799352",
-     "easy": "대구 아파트의 웃지 못할 민폐 복장 사건",
+     "title": "ㅂㅈㅇ한테 고소당해서 조사 받으러 오라네요",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056621",
+     "easy": "개인 관련 글",
      "category": "사회",
      "issue_id": null,
      "hot": false,
      "comment_count": null
     },
     {
-     "title": "[iOS/안드][1인개발] HWP 뷰어 '한쪽' 광고 제거 코드 4탄 나눕니다 (안드 아이폰 각 50장)",
-     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomapp&no=11580",
-     "easy": "스마트폰 문서 뷰어 앱 광고 제거 이용권 나눔",
-     "category": "IT·과학",
+     "title": "뭘하면 이렇게 되냐?",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056616",
+     "easy": "어쩌다 이런 일이 생겼는지 묻는 글",
+     "category": "사회",
      "issue_id": null,
      "hot": false,
      "comment_count": null
     },
     {
-     "title": "광고/제휴",
-     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=faq&no=17",
-     "easy": "광고 및 제휴 안내",
-     "category": "경제",
+     "title": "누구에게나 걸려있는 참된 논리",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056624",
+     "easy": "누구나 공감할 수 있는 올바른 논리",
+     "category": "사회",
      "issue_id": null,
      "hot": false,
      "comment_count": null
-    }
-   ],
-   "list_url": "https://www.ppomppu.co.kr/hot.php",
-   "state": "ok",
-   "status": "9개"
-  },
-  {
-   "key": "bobaedream",
-   "name": "보배드림",
-   "items": [
+    },
     {
      "title": "이것만 알아라",
      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056603",
@@ -1041,17 +969,17 @@
     {
      "title": "이재명에게 저주 퍼붓는 딴천지",
      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056604",
-     "easy": "이재명 대표를 향한 비판적인 반응",
+     "easy": "이재명 대표를 비판하는 내용의 글",
      "category": "정치",
-     "issue_id": "i1",
-     "hot": true,
+     "issue_id": null,
+     "hot": false,
      "comment_count": null
     },
     {
      "title": "축의금 천만원",
      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056615",
-     "easy": "축의금으로 천만 원을 낸 사연",
-     "category": "생활",
+     "easy": "천만 원에 달하는 축의금 이야기",
+     "category": "사회",
      "issue_id": null,
      "hot": false,
      "comment_count": null
@@ -1059,17 +987,17 @@
     {
      "title": "학력위조 유시민도 장관되었구만 ㅎ",
      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056611",
-     "easy": "유시민 전 장관의 과거 학력 논란 언급",
+     "easy": "유시민 전 장관에 대한 단상",
      "category": "정치",
-     "issue_id": "i1",
-     "hot": true,
+     "issue_id": null,
+     "hot": false,
      "comment_count": null
     },
     {
      "title": "헌법학자 \"조희대가 대법원전체를 대변하는것 아냐. 문제되는것..",
      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056606",
-     "easy": "조희대 대법원장 관련 헌법학자의 발언",
-     "category": "사회",
+     "easy": "조희대 대법원장에 대한 헌법학자의 견해",
+     "category": "정치",
      "issue_id": "i1",
      "hot": true,
      "comment_count": null
@@ -1077,43 +1005,16 @@
     {
      "title": "판사가 날뛰면 나라가망함",
      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056614",
-     "easy": "판사의 권한 남용이 나라를 위태롭게 한다는 주장",
-     "category": "사회",
-     "issue_id": "i1",
-     "hot": true,
+     "easy": "판사의 판결과 국가 안위에 대한 생각",
+     "category": "정치",
+     "issue_id": null,
+     "hot": false,
      "comment_count": null
     },
     {
      "title": "친청파 이제 장경태까지 대놓고 합류시키는 건가",
      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056602",
-     "easy": "정치권 인사의 행보에 관한 이야기",
-     "category": "정치",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "안동팔꼽추새끼 = 안동팔빙신새끼= 가스반명수 = 반명808",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056596",
-     "easy": "개인 간의 갈등과 비속어가 포함된 비난 글",
-     "category": "사회",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "ㅇㅈㅊ 시그널2에 공수처 얘기 나오는데 너무 문정부 생각남ㅋ..",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056607",
-     "easy": "드라마 속 공수처 내용과 지난 정부 연상",
-     "category": "정치",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "봉지욱을 초청한 얼 빠진 김승원",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1056608",
-     "easy": "국회의원의 행사 초청과 관련된 정치 뉴스",
+     "easy": "더불어민주당 내부 정치 상황에 대한 글",
      "category": "정치",
      "issue_id": null,
      "hot": false,
@@ -1137,8 +1038,8 @@
    "name": "다음뉴스",
    "items": [],
    "list_url": "https://news.daum.net/",
-   "state": "blocked",
-   "status": "robots.txt가 막고 있어 건너뜀"
+   "state": "error",
+   "status": "사이트 접속 실패(ConnectTimeout), 건너뜀"
   },
   {
    "key": "youtube",
@@ -1147,11 +1048,11 @@
     {
      "title": "≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리 — 무비띵크_Movie Think",
      "url": "https://www.youtube.com/watch?v=4dSnwp8xnGs",
-     "easy": "영화 어벤져스 둠스데이 내용 분석과 정리",
+     "easy": "영화 어벤져스: 둠스데이 내용 분석",
      "category": "문화·연예",
      "issue_id": "i0",
      "hot": true,
-     "comment_count": 11313
+     "comment_count": 11321
     },
     {
      "title": "승자전에서 보여준 쇼메이커의 자연재해 경기력 ｜SLL EP.15 — 튜브김민교",
@@ -1160,7 +1061,7 @@
      "category": "스포츠",
      "issue_id": null,
      "hot": false,
-     "comment_count": 263
+     "comment_count": 269
     },
     {
      "title": "《OUT OF LINE》 크리스마스 특별편 예고편 | CHRISTMAS SPECIAL TRAILER | BL AI Drama — CLIFF STUDIO",
@@ -1169,70 +1070,70 @@
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
-     "comment_count": 195
+     "comment_count": 196
     },
     {
      "title": "증스데이 — 랄로",
      "url": "https://www.youtube.com/watch?v=9NdvK3yKKL0",
-     "easy": "인기 인터넷 방송인의 어벤져스 관련 방송",
+     "easy": "어벤져스 관련 인터넷 방송 영상",
      "category": "문화·연예",
      "issue_id": "i0",
      "hot": true,
-     "comment_count": 388
+     "comment_count": 403
     },
     {
      "title": "✔️ 진짜 끝났다. 어벤져스 : 둠스데이 리뷰 | 메피셜 트레일러 — 메탈킴",
      "url": "https://www.youtube.com/watch?v=6V2t69fq_Uk",
-     "easy": "영화 어벤져스 둠스데이 예고편 분석 리뷰",
+     "easy": "어벤져스: 둠스데이 영화 리뷰",
      "category": "문화·연예",
      "issue_id": "i0",
      "hot": true,
-     "comment_count": 619
+     "comment_count": 627
     },
     {
      "title": "[공식Live] 2026 로스트아크 윈터 쇼케이스 / LOST ARK WINTER SHOWCASE — 로스트아크 LOST ARK",
      "url": "https://www.youtube.com/watch?v=Ym1tt0X5fyI",
      "easy": "로스트아크 겨울 행사이벤트 생방송",
-     "category": "문화·연예",
+     "category": "IT·과학",
      "issue_id": null,
      "hot": false,
-     "comment_count": 115
+     "comment_count": 121
     },
     {
      "title": "괴물컵 개최합니다 — 괴물쥐 유튜브",
      "url": "https://www.youtube.com/watch?v=ivGaPemJeYw",
-     "easy": "인기 인터넷 방송인의 게임 대회 개최 안내",
+     "easy": "괴물쥐 유튜브의 게임 대회 개최 안내",
      "category": "스포츠",
      "issue_id": null,
      "hot": false,
-     "comment_count": 331
+     "comment_count": 363
     },
     {
      "title": "\"그냥 밸붕입니다\" 대회에서 전라인 터트리고 다니는 쇼메이커 ㄷㄷ | SLL 8강 승자조 | SLL EP.13 — 클리드",
      "url": "https://www.youtube.com/watch?v=GtgBNES46bc",
-     "easy": "대회에서 뛰어난 실력을 보여준 선수 이야기",
+     "easy": "대회에서 압도적인 실력을 보여주는 쇼메이커",
      "category": "스포츠",
      "issue_id": null,
      "hot": false,
-     "comment_count": 215
-    },
-    {
-     "title": "*1,574,685,110,879*알의 모래를 한 톨씩 줍는 게임 — YouTube지누",
-     "url": "https://www.youtube.com/watch?v=JC6KggKDu2k",
-     "easy": "모래를 한 톨씩 줍는 독특한 게임 방송",
-     "category": "IT·과학",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": 185
+     "comment_count": 218
     },
     {
      "title": "끝나지 않는 제 7회 후열의 밤 — 왈도쿤",
      "url": "https://www.youtube.com/watch?v=EHdkhVDcZmM",
-     "easy": "인터넷 방송인의 장시간 생방송 뒷이야기",
+     "easy": "왈도쿤의 후열의 밤 방송 영상",
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
-     "comment_count": 370
+     "comment_count": 384
+    },
+    {
+     "title": "*1,574,685,110,879*알의 모래를 한 톨씩 줍는 게임 — YouTube지누",
+     "url": "https://www.youtube.com/watch?v=JC6KggKDu2k",
+     "easy": "지누의 모래 줍기 게임 방송 영상",
+     "category": "문화·연예",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": 188
     }
    ],
    "list_url": "https://www.youtube.com/feed/trending",
@@ -1242,9 +1143,9 @@
  ],
  "words": [
   {
-   "word": "근황",
-   "meaning": "요즘 사는 모습이나 상황 (인터넷 글 제목에 자주 붙음)",
-   "example": "그 가수 근황"
+   "word": "ㄷㄷ",
+   "meaning": "'덜덜'. 놀랍거나 무서울 때 쓰는 표현",
+   "example": "가격 보고 ㄷㄷ"
   },
   {
    "word": "스포",
@@ -1252,19 +1153,9 @@
    "example": "스포 하지 마!"
   },
   {
-   "word": "ㄷㄷ",
-   "meaning": "'덜덜'. 놀랍거나 무서울 때 쓰는 표현",
-   "example": "가격 보고 ㄷㄷ"
-  },
-  {
-   "word": "ㅇㅈ",
-   "meaning": "'인정'. 동의한다는 뜻",
-   "example": "그 말 ㅇㅈ"
-  },
-  {
-   "word": "레전드",
-   "meaning": "두고두고 이야기될 만큼 대단하거나 어이없는 일",
-   "example": "오늘 경기는 레전드였다"
+   "word": "손절",
+   "meaning": "원래는 손해를 감수하고 주식을 파는 것. 사람과 관계를 끊는다는 뜻으로도 씀",
+   "example": "그 친구랑은 손절했어"
   },
   {
    "word": "짤",
@@ -1272,9 +1163,14 @@
    "example": "웃긴 짤 보내줄게"
   },
   {
-   "word": "ㄹㅇ",
-   "meaning": "'레알(진짜)'. 정말이라는 뜻",
-   "example": "이거 ㄹㅇ 맛있어"
+   "word": "근황",
+   "meaning": "요즘 사는 모습이나 상황 (인터넷 글 제목에 자주 붙음)",
+   "example": "그 가수 근황"
+  },
+  {
+   "word": "ㅇㅈ",
+   "meaning": "'인정'. 동의한다는 뜻",
+   "example": "그 말 ㅇㅈ"
   }
  ],
  "people": [
@@ -1282,24 +1178,24 @@
    "name": "이재명",
    "who": "대한민국의 제21대 대통령",
    "why": "온라인에서 여러 이야기가 오가며 이름이 자주 오르내려요.",
-   "mentions": 4,
+   "mentions": 3,
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/President_Lee_Jae_Myung_20260306.jpg/330px-President_Lee_Jae_Myung_20260306.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "wiki": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85",
    "news_used": false
   },
   {
-   "name": "정형돈",
-   "who": "대한민국의 희극인, 방송인",
-   "why": "지드래곤의 연락처를 지웠다는 방송 내용이 퍼지며 화제예요.",
+   "name": "조희대",
+   "who": "대한민국 제17대 대법원장",
+   "why": "탄핵 관련 찬반 의견이 엇갈리며 온라인에서 자주 언급되고 있어요.",
    "mentions": 3,
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Jeong_Hyeong-don_from_acrofan.jpg/330px-Jeong_Hyeong-don_from_acrofan.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "wiki": "https://ko.wikipedia.org/wiki/%EC%A0%95%ED%98%95%EB%8F%88",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/be/Jo_Heede_in_his_17th_Chief_Justice_inauguration_ceremony.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "wiki": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80",
    "news_used": false
   },
   {
    "name": "한동훈",
    "who": "대한민국의 검사 출신 정치인",
-   "why": "시민들의 시국선언을 듣는 모습과 SNS 활동 등이 전해지며 화제예요.",
+   "why": "대법원장 탄핵 반대 집회와 관련된 SNS 글이 올라와 화제예요.",
    "mentions": 3,
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Han_dong_hoon_2026.png/330px-Han_dong_hoon_2026.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "wiki": "https://ko.wikipedia.org/wiki/%ED%95%9C%EB%8F%99%ED%9B%88",
