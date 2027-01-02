@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T03:28:53+09:00",
+ "updated_at": "2027-01-02T09:01:50+09:00",
  "method": "ai",
  "post_count": 400,
  "sources": [
@@ -18,8 +18,8 @@
   {
    "key": "theqoo",
    "name": "더쿠",
-   "status": "20개",
-   "state": "ok"
+   "status": "HTTP 403",
+   "state": "error"
   },
   {
    "key": "ruliweb",
@@ -48,8 +48,8 @@
   {
    "key": "ppomppu",
    "name": "뽐뿌",
-   "status": "글 링크를 찾지 못함 (post_pattern 확인 필요)",
-   "state": "error"
+   "status": "15개",
+   "state": "ok"
   },
   {
    "key": "bobaedream",
@@ -66,8 +66,8 @@
   {
    "key": "daumnews",
    "name": "다음뉴스",
-   "status": "사이트 접속 실패(ConnectTimeout), 건너뜀",
-   "state": "error"
+   "status": "robots.txt가 막고 있어 건너뜀",
+   "state": "blocked"
   },
   {
    "key": "youtube",
@@ -78,378 +78,9 @@
  ],
  "issues": [
   {
-   "headline": "건강보험공단 재정 유용 및 직원 급여 부당 사용 논란",
-   "summary": "건강보험공단에서 수천억 원의 재정을 인건비 등으로 부당하게 사용했다는 의혹과 이에 대한 노조의 성명문 발표 등이 이어지고 있다.",
-   "why": "국민의 건강보험료가 연관된 대규모 예산 유출 의혹이라 사회적 공분이 크기 때문이다.",
-   "category": "사회",
-   "hot": true,
-   "communities": [
-    {
-     "key": "bobaedream",
-     "name": "보배드림",
-     "count": 1,
-     "framing": "공단의 부적절한 행태를 강하게 질타하는 분위기이다.",
-     "tone": "cold",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059553",
-     "comment_count": null
-    },
-    {
-     "key": "ppomppu",
-     "name": "뽐뿌",
-     "count": 1,
-     "framing": "최근 불거진 건보공단 관련 소식을 공유하며 허탈해하고 있다.",
-     "tone": "cold",
-     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29424",
-     "comment_count": null
-    },
-    {
-     "key": "theqoo",
-     "name": "더쿠",
-     "count": 3,
-     "framing": "직원 급여로 예산을 부당 사용한 점을 집중적으로 다루며 비판하고 있다.",
-     "tone": "cold",
-     "url": "https://theqoo.net/hot/4447960822",
-     "comment_count": null
-    }
-   ],
-   "posts": [
-    {
-     "title": "건강보험공단 하는 짓거리",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059553",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "최근 난리난 건강보험공단 ㄷ",
-     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29424",
-     "source": "ppomppu",
-     "source_name": "뽐뿌"
-    },
-    {
-     "title": "건보료 5천억 해드신 건강보험공단 노조 성명문(feat. 환수 거부)",
-     "url": "https://theqoo.net/hot/4447960822",
-     "source": "theqoo",
-     "source_name": "더쿠"
-    },
-    {
-     "title": "5·6급 직원을 4급으로 입력해 월급 더 타간 건보공단",
-     "url": "https://theqoo.net/hot/4448215780",
-     "source": "theqoo",
-     "source_name": "더쿠"
-    },
-    {
-     "title": "직방펌) 건보공단, 건강보험재정에서 4292억 빼돌려서 인건비로 부당사용",
-     "url": "https://theqoo.net/hot/4447932435",
-     "source": "theqoo",
-     "source_name": "더쿠"
-    }
-   ],
-   "first_seen": "2027-01-01T00:40:19+09:00",
-   "unverified": false,
-   "score": 44.24,
-   "id": "i0",
-   "trend": {
-    "series": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     5
-    ],
-    "label": "화제 중",
-    "dir": "flat",
-    "hours": "1일째 화제"
-   }
-  },
-  {
-   "headline": "연말연시 방송사 연기대상 및 가요대제전 개최",
-   "summary": "지상파 방송사들의 연기대상과 가요대제전에서 다수의 배우와 가수들이 상을 받고 특별 무대를 선보였다.",
-   "why": "한 해를 마무리하는 연말 시상식과 축하 무대에 대한 대중의 관심이 집중되었기 때문이다.",
-   "category": "문화·연예",
-   "hot": true,
-   "communities": [
-    {
-     "key": "theqoo",
-     "name": "더쿠",
-     "count": 7,
-     "framing": "수상자 소식과 화려한 컬래버레이션 무대를 실시간으로 전하며 즐기는 분위기이다.",
-     "tone": "good",
-     "url": "https://theqoo.net/hot/4447745420",
-     "comment_count": null
-    },
-    {
-     "key": "youtube",
-     "name": "유튜브",
-     "count": 1,
-     "framing": "",
-     "tone": "",
-     "url": "https://www.youtube.com/watch?v=xRJx8hF-knQ",
-     "comment_count": 743
-    }
-   ],
-   "posts": [
-    {
-     "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
-     "url": "https://theqoo.net/hot/4447745420",
-     "source": "theqoo",
-     "source_name": "더쿠"
-    },
-    {
-     "title": "[2026 MBC 가요대제전] IVE 안유진 X ADP 우찬 - Only One (보아 커버)",
-     "url": "https://theqoo.net/hot/4447652794",
-     "source": "theqoo",
-     "source_name": "더쿠"
-    },
-    {
-     "title": "[2026 SBS 연기대상] '멋진 신세계’ 허남준, 미니시리즈 로맨틱 코미디 남자부문 최우수연기상 수상🎉",
-     "url": "https://theqoo.net/hot/4447719199",
-     "source": "theqoo",
-     "source_name": "더쿠"
-    },
-    {
-     "title": "[2026 KBS 연기대상🏆] 대상 - 남궁민, 장혁 (w. 수상소감)",
-     "url": "https://theqoo.net/hot/4447639855",
-     "source": "theqoo",
-     "source_name": "더쿠"
-    },
-    {
-     "title": "XIA(김준수) - Too Love + 찾았다 + How Can I Love You + 사랑은 눈꽃처럼 [2026 KBS 연기대상]",
-     "url": "https://theqoo.net/hot/4447551243",
-     "source": "theqoo",
-     "source_name": "더쿠"
-    },
-    {
-     "title": "[2026 MBC 가요대제전] ATEEZ 우영 X ADP 베일리 - I Need A Girl",
-     "url": "https://theqoo.net/hot/4447587427",
-     "source": "theqoo",
-     "source_name": "더쿠"
-    },
-    {
-     "title": "<2026 SBS 연기대상> '멋진 신세계’ 임지연♥허남준 베스트 커플상 수상🎉",
-     "url": "https://theqoo.net/hot/4447586675",
-     "source": "theqoo",
-     "source_name": "더쿠"
-    },
-    {
-     "title": "IVE ANYUJIN X ALLDAY PROJECT WOOCHAN - 'Only One' Performance Video — IVE",
-     "url": "https://www.youtube.com/watch?v=xRJx8hF-knQ",
-     "source": "youtube",
-     "source_name": "유튜브"
-    }
-   ],
-   "first_seen": "2027-01-01T00:40:19+09:00",
-   "unverified": false,
-   "score": 42.8,
-   "id": "i1",
-   "trend": {
-    "series": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     8
-    ],
-    "label": "화제 중",
-    "dir": "flat",
-    "hours": "1일째 화제"
-   },
-   "thumb": {
-    "id": "xRJx8hF-knQ",
-    "url": "https://www.youtube.com/watch?v=xRJx8hF-knQ",
-    "title": "IVE ANYUJIN X ALLDAY PROJECT WOOCHAN - 'Only One' Performance Video",
-    "channel": "IVE",
-    "img": "https://i.ytimg.com/vi/xRJx8hF-knQ/hqdefault.jpg"
-   }
-  },
-  {
-   "headline": "외국인 커뮤니티의 한식 관련 반응 소식",
-   "summary": "일부 외국인들 사이에서 한식이 설사를 유발한다는 주장이나 관련 의견이 제기되어 온라인상에서 공유되고 있다.",
-   "why": "음식 문화에 대한 외국인의 독특한 반응이 국내 누리꾼들의 호기심을 자극했기 때문이다.",
-   "category": "생활",
-   "hot": true,
-   "communities": [
-    {
-     "key": "bobaedream",
-     "name": "보배드림",
-     "count": 1,
-     "framing": "해당 내용을 커뮤니티 이슈로 공유하고 있다.",
-     "tone": "mixed",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059760",
-     "comment_count": null
-    },
-    {
-     "key": "instiz",
-     "name": "인스티즈",
-     "count": 1,
-     "framing": "",
-     "tone": "",
-     "url": "https://www.instiz.net/pt/7942067",
-     "comment_count": null
-    },
-    {
-     "key": "theqoo",
-     "name": "더쿠",
-     "count": 1,
-     "framing": "외국인들의 색다른 반응에 대해 신기해하거나 의아하다는 반응이다.",
-     "tone": "mixed",
-     "url": "https://theqoo.net/hot/4448256014",
-     "comment_count": null
-    }
-   ],
-   "posts": [
-    {
-     "title": "한식이 설사를 일으키는 음식인것 같다는 외국인들",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059760",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "한식이 설사를 일으키는 음식인것 같다는 외국인들",
-     "url": "https://www.instiz.net/pt/7942067",
-     "source": "instiz",
-     "source_name": "인스티즈"
-    },
-    {
-     "title": "한식이 설사를 유발하는 음식인것 같다는 외국인들",
-     "url": "https://theqoo.net/hot/4448256014",
-     "source": "theqoo",
-     "source_name": "더쿠"
-    }
-   ],
-   "first_seen": "2027-01-01T00:40:19+09:00",
-   "unverified": false,
-   "score": 38.34,
-   "id": "i2",
-   "trend": {
-    "series": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     3
-    ],
-    "label": "화제 중",
-    "dir": "flat",
-    "hours": "1일째 화제"
-   }
-  },
-  {
-   "headline": "박정희 전 대통령 관련 역사·평가 논쟁",
-   "summary": "박정희 전 대통령의 경제 정책 및 과거 행적을 두고 대구 경북 지역의 인식과 외신 보도, 정치권의 반응 등이 엇갈리고 있다.",
-   "why": "한국 현대 정치사와 지역 감정, 역사적 인물에 대한 평가가 여전히 민감한 화두이기 때문이다.",
-   "category": "정치",
-   "hot": true,
-   "communities": [
-    {
-     "key": "bobaedream",
-     "name": "보배드림",
-     "count": 5,
-     "framing": "과거 행적과 외신 평가 등을 인용하며 비판적인 시각을 드러내고 있다.",
-     "tone": "cold",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059792",
-     "comment_count": null
-    },
-    {
-     "key": "theqoo",
-     "name": "더쿠",
-     "count": 1,
-     "framing": "지역 내 조형물이나 관련 소식을 담담하게 전달하고 있다.",
-     "tone": "mixed",
-     "url": "https://theqoo.net/hot/4448244997",
-     "comment_count": null
-    }
-   ],
-   "posts": [
-    {
-     "title": "박정희 경제에 대한 대구 경북인들의 착각",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059792",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "새누리 \"독재자 박정희라는 말을 외신은 쓰지 말아달라\"",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059780",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "지미카터 \"박정희는 무식했고 무능했으며 북한과 어울리는 사람..",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059774",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "구미는 어떤 곳일까...",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059772",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "경상북도 대구의 '신' 박정희에 대해서 알아보자",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059778",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "구미 밤하늘에 등장한 박정희 얼굴",
-     "url": "https://theqoo.net/hot/4448244997",
-     "source": "theqoo",
-     "source_name": "더쿠"
-    }
-   ],
-   "first_seen": "2027-01-02T03:28:30+09:00",
-   "unverified": false,
-   "score": 37.06,
-   "id": "i3",
-   "trend": {
-    "series": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     6
-    ],
-    "label": "새로 떠오름",
-    "dir": "new",
-    "hours": "방금 떠오른 화제"
-   }
-  },
-  {
-   "headline": "SM엔터테인먼트 신인 보이그룹 '익스틴스' 데뷔 관심",
-   "summary": "SM엔터테인먼트의 새로운 9인조 신인 보이그룹 '익스틴스'의 데뷔 트레일러와 멤버 얼굴이 공개되면서 반응이 이어지고 있다.",
-   "why": "대형 기획사의 신인 그룹 출범은 가요계 팬들의 큰 이목을 끌기 때문이다.",
+   "headline": "SM엔터테인먼트 신인 그룹 익스틴스 데뷔",
+   "summary": "에스엠엔터테인먼트의 새로운 9인조 보이그룹 익스틴스의 데뷔 트레일러와 멤버들의 얼굴이 공개되어 관심을 모으고 있다.",
+   "why": "대형 기획사의 신인 그룹 공개에 팬들의 이목이 집중되기 때문에",
    "category": "문화·연예",
    "hot": true,
    "communities": [
@@ -457,7 +88,7 @@
      "key": "instiz",
      "name": "인스티즈",
      "count": 3,
-     "framing": "신인 멤버들의 비주얼과 데뷔 소식을 빠르게 공유하며 기대감을 드러내고 있다.",
+     "framing": "신인 멤버들의 비주얼과 데뷔 소식을 흥미롭게 지켜봄",
      "tone": "good",
      "url": "https://www.instiz.net/name_enter/101401615",
      "comment_count": null
@@ -466,7 +97,7 @@
      "key": "theqoo",
      "name": "더쿠",
      "count": 1,
-     "framing": "신인 그룹의 트레일러 공개에 관심을 보이고 있다.",
+     "framing": "공개된 트레일러와 멤버 구성에 대해 다양한 반응을 보임",
      "tone": "good",
      "url": "https://theqoo.net/hot/4447725208",
      "comment_count": null
@@ -501,6 +132,297 @@
    "first_seen": "2027-01-01T06:48:58+09:00",
    "unverified": false,
    "score": 31.36,
+   "id": "i0",
+   "trend": {
+    "series": [
+     0,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "label": "유지",
+    "dir": "flat",
+    "hours": "1일째 화제"
+   }
+  },
+  {
+   "headline": "건강보험공단 직원 인건비 부당 사용 논란",
+   "summary": "건강보험공단에서 직원의 직급을 잘못 입력하는 등의 방식으로 대규모 자금을 인건비로 부당하게 사용했다는 소식이 전해지며 비판이 제기되고 있다.",
+   "why": "공공기관의 예산 집행과 도덕성 문제에 대해 많은 이들이 분노하고 있어서",
+   "category": "사회",
+   "hot": true,
+   "communities": [
+    {
+     "key": "ppomppu",
+     "name": "뽐뿌",
+     "count": 1,
+     "framing": "최근 불거진 건보공단 관련 소식을 공유하며 문제 제기",
+     "tone": "cold",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29424",
+     "comment_count": null
+    },
+    {
+     "key": "theqoo",
+     "name": "더쿠",
+     "count": 3,
+     "framing": "내부 노조 성명문과 세부 정황을 공유하며 공분함",
+     "tone": "cold",
+     "url": "https://theqoo.net/hot/4447960822",
+     "comment_count": null
+    }
+   ],
+   "posts": [
+    {
+     "title": "최근 난리난 건강보험공단 ㄷ",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29424",
+     "source": "ppomppu",
+     "source_name": "뽐뿌"
+    },
+    {
+     "title": "건보료 5천억 해드신 건강보험공단 노조 성명문(feat. 환수 거부)",
+     "url": "https://theqoo.net/hot/4447960822",
+     "source": "theqoo",
+     "source_name": "더쿠"
+    },
+    {
+     "title": "5·6급 직원을 4급으로 입력해 월급 더 타간 건보공단",
+     "url": "https://theqoo.net/hot/4448215780",
+     "source": "theqoo",
+     "source_name": "더쿠"
+    },
+    {
+     "title": "직방펌) 건보공단, 건강보험재정에서 4292억 빼돌려서 인건비로 부당사용",
+     "url": "https://theqoo.net/hot/4447932435",
+     "source": "theqoo",
+     "source_name": "더쿠"
+    }
+   ],
+   "first_seen": "2027-01-01T11:37:00+09:00",
+   "unverified": false,
+   "score": 31.24,
+   "id": "i1",
+   "trend": {
+    "series": [
+     0,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4
+    ],
+    "label": "유지",
+    "dir": "flat",
+    "hours": "21시간째 화제"
+   }
+  },
+  {
+   "headline": "임영웅 방송 출연 및 무대 모음 화제",
+   "summary": "가수 임영웅이 출연한 방송 프로그램이 높은 시청률을 기록하고, 각종 무대 영상이 좋은 반응을 얻고 있다.",
+   "why": "대중적 인기가 높은 가수의 방송 활동에 팬들의 호응이 이어지기 때문에",
+   "category": "문화·연예",
+   "hot": true,
+   "communities": [
+    {
+     "key": "instiz",
+     "name": "인스티즈",
+     "count": 1,
+     "framing": "기록적인 시청률과 화제성을 언급함",
+     "tone": "good",
+     "url": "https://www.instiz.net/name_enter/101404350",
+     "comment_count": null
+    },
+    {
+     "key": "theqoo",
+     "name": "더쿠",
+     "count": 3,
+     "framing": "뛰어난 노래 실력과 방송 내용에 호평을 보냄",
+     "tone": "good",
+     "url": "https://theqoo.net/hot/4448244521",
+     "comment_count": null
+    }
+   ],
+   "posts": [
+    {
+     "title": "정보/소식 아무도 못 깬 2%의 벽 임영웅이 뚫었다…'더 시즌즈' 2.6% 시청률로 역대 최..",
+     "url": "https://www.instiz.net/name_enter/101404350",
+     "source": "instiz",
+     "source_name": "인스티즈"
+    },
+    {
+     "title": "노래를 너무 잘해서 반응 좋은 '성시경의 고막남친' 임영웅 미니콘서트 무대모음",
+     "url": "https://theqoo.net/hot/4448244521",
+     "source": "theqoo",
+     "source_name": "더쿠"
+    },
+    {
+     "title": "본방으로 보니 더 충격적인 임영웅 & 현봉식 '거리에서' 사기극 (풀버전)",
+     "url": "https://theqoo.net/hot/4448233295",
+     "source": "theqoo",
+     "source_name": "더쿠"
+    },
+    {
+     "title": "일본인, 중국인들까지 제대로 속아버린 현봉식 & 임영웅의 사기극(?)",
+     "url": "https://theqoo.net/hot/4447880359",
+     "source": "theqoo",
+     "source_name": "더쿠"
+    }
+   ],
+   "first_seen": "2027-01-01T19:10:18+09:00",
+   "unverified": false,
+   "score": 30.42,
+   "id": "i2",
+   "trend": {
+    "series": [
+     0,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "label": "유지",
+    "dir": "flat",
+    "hours": "13시간째 화제"
+   },
+   "thumb": {
+    "id": "1H6SQfLYJhM",
+    "url": "https://www.youtube.com/watch?v=1H6SQfLYJhM",
+    "title": "[미리보기] 임영웅 X 성시경 - 슬픈 인연 (015B VER.) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+    "channel": "KBS Kpop",
+    "img": "https://i.ytimg.com/vi/1H6SQfLYJhM/hqdefault.jpg"
+   }
+  },
+  {
+   "headline": "고아라 개인 문제 관련 보도",
+   "summary": "배우 고아라가 새해 첫날 손을 맞잡은 사진을 공개하며 개인 문제와 관련된 모습을 보여 눈길을 끌고 있다.",
+   "why": "유명 배우의 개인적인 근황에 대한 대중의 호기심이 크기 때문에",
+   "category": "문화·연예",
+   "hot": true,
+   "communities": [
+    {
+     "key": "instiz",
+     "name": "인스티즈",
+     "count": 1,
+     "framing": "배우의 SNS 게시물과 관련된 소식을 가볍게 공유함",
+     "tone": "mixed",
+     "url": "https://www.instiz.net/pt/7942383",
+     "comment_count": null
+    },
+    {
+     "key": "theqoo",
+     "name": "더쿠",
+     "count": 1,
+     "framing": "새해 첫날 전해진 관련 소식에 대해 다양한 반응을 보임",
+     "tone": "mixed",
+     "url": "https://theqoo.net/hot/4448182326",
+     "comment_count": null
+    }
+   ],
+   "posts": [
+    {
+     "title": "강제로 럽스타 올리게 된 배우 고아라",
+     "url": "https://www.instiz.net/pt/7942383",
+     "source": "instiz",
+     "source_name": "인스티즈"
+    },
+    {
+     "title": "고아라, 새해 첫날 '♥열애' 암시?..손 꼭 맞잡은 럽스타 공개 '술렁'",
+     "url": "https://theqoo.net/hot/4448182326",
+     "source": "theqoo",
+     "source_name": "더쿠"
+    }
+   ],
+   "first_seen": "2027-01-02T03:28:30+09:00",
+   "unverified": true,
+   "score": 25.48,
+   "id": "i3",
+   "trend": {
+    "series": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ],
+    "label": "화제 중",
+    "dir": "flat",
+    "hours": "5시간째 화제"
+   }
+  },
+  {
+   "headline": "미국의 이란 공습 관련 소식 확산",
+   "summary": "미국이 이란을 상대로 공습을 개시했다는 외신 보도와 함께 중동 지역 긴장감이 고조되고 있다는 소식이 공유되고 있다.",
+   "why": "국제 정세와 국내 경제에 미칠 파장이 클 것으로 예상되기 때문에",
+   "category": "정치",
+   "hot": true,
+   "communities": [
+    {
+     "key": "instiz",
+     "name": "인스티즈",
+     "count": 1,
+     "framing": "외신 속보 내용을 전달하며 긴장하는 분위기",
+     "tone": "mixed",
+     "url": "https://www.instiz.net/name_enter/101404367",
+     "comment_count": null
+    },
+    {
+     "key": "ppomppu",
+     "name": "뽐뿌",
+     "count": 1,
+     "framing": "중동 지역의 급박한 무력 충돌 소식을 주목함",
+     "tone": "mixed",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471564",
+     "comment_count": null
+    }
+   ],
+   "posts": [
+    {
+     "title": "정보/소식 [속보] 미군, 트럼프 지시에 이란 공습 개시 <美 뉴욕포스트>",
+     "url": "https://www.instiz.net/name_enter/101404367",
+     "source": "instiz",
+     "source_name": "인스티즈"
+    },
+    {
+     "title": "이란 공습 초읽기 ㄷㄷ",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471564",
+     "source": "ppomppu",
+     "source_name": "뽐뿌"
+    }
+   ],
+   "first_seen": "2027-01-02T09:01:17+09:00",
+   "unverified": true,
+   "score": 24.98,
    "id": "i4",
    "trend": {
     "series": [
@@ -516,170 +438,84 @@
      0,
      0,
      0,
-     4
+     2
     ],
-    "label": "화제 중",
-    "dir": "flat",
-    "hours": "20시간째 화제"
+    "label": "새로 떠오름",
+    "dir": "new",
+    "hours": "방금 떠오른 화제"
    }
   },
   {
-   "headline": "문재인 전 대통령 관련 정치권 평가와 논란",
-   "summary": "문재인 전 대통령의 과거 정책 성과와 탈당 요구, 정치적 행보를 두고 커뮤니티에서 다양한 비판과 의견이 오가고 있다.",
-   "why": "여권과 야권 사이의 정치적 책임 공방에서 전직 대통령의 거취가 계속 언급되기 때문이다.",
-   "category": "정치",
-   "hot": false,
-   "communities": [
-    {
-     "key": "bobaedream",
-     "name": "보배드림",
-     "count": 8,
-     "framing": "정치적 행보와 과거 공약 이행률 등을 거론하며 비판적인 목소리가 높다.",
-     "tone": "cold",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059575",
-     "comment_count": null
-    }
-   ],
-   "posts": [
-    {
-     "title": "문재인 병신의 공약 달성율",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059575",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "[속보] 문재인, 이재명 성과 당내 분란에 묻혀 안타깝다.",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059715",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "잊혀지려는 사람의 자세",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059572",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "문재인은 이제 누굴 내보낼까?",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059711",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "문재인은 탈당하는게 맞음",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059718",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "문이 풍산개 파양한거 대충 스토리가 이래",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059777",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "권양숙 여사와 만난 김민석",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059767",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    },
-    {
-     "title": "문재인 변호 \"페스카마호 선상반란사건\"11명을죽인 살인마 변..",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059779",
-     "source": "bobaedream",
-     "source_name": "보배드림"
-    }
-   ],
-   "first_seen": "2027-01-01T06:48:58+09:00",
-   "unverified": false,
-   "score": 31.74,
-   "id": "i5",
-   "trend": {
-    "series": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     8
-    ],
-    "label": "화제 중",
-    "dir": "flat",
-    "hours": "20시간째 화제"
-   }
-  },
-  {
-   "headline": "임영웅과 배우 현봉식의 노래 무대 화제",
-   "summary": "성시경의 프로그램 등에서 임영웅과 배우 현봉식이 함께 선보인 '거리에서' 무대와 관련 영상들이 큰 호응을 얻고 있다.",
-   "why": "대중 가사와 배우의 의외의 가이스틱한 조합이 신선한 재미와 감동을 주었기 때문이다.",
+   "headline": "연말 연기대상 및 가요대제전 주요 수상 소식",
+   "summary": "방송사별 연말 시상식에서 배우들과 가요계 스타들이 대상 및 주요 상을 수상하며 화제를 모았다.",
+   "why": "한 해를 마무리하는 방송 3사 연말 행사의 결과에 관심이 높기 때문에",
    "category": "문화·연예",
    "hot": false,
    "communities": [
     {
      "key": "theqoo",
      "name": "더쿠",
-     "count": 4,
-     "framing": "빼어난 노래 실력과 무대 반응을 긍정적으로 조명하고 있다.",
+     "count": 5,
+     "framing": "각종 부문 수상자와 무대 소식을 상세히 공유함",
      "tone": "good",
-     "url": "https://theqoo.net/hot/4448244521",
+     "url": "https://theqoo.net/hot/4447745420",
      "comment_count": null
     }
    ],
    "posts": [
     {
-     "title": "노래를 너무 잘해서 반응 좋은 '성시경의 고막남친' 임영웅 미니콘서트 무대모음",
-     "url": "https://theqoo.net/hot/4448244521",
+     "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
+     "url": "https://theqoo.net/hot/4447745420",
      "source": "theqoo",
      "source_name": "더쿠"
     },
     {
-     "title": "본방으로 보니 더 충격적인 임영웅 & 현봉식 '거리에서' 사기극 (풀버전)",
-     "url": "https://theqoo.net/hot/4448233295",
+     "title": "[2026 MBC 가요대제전] IVE 안유진 X ADP 우찬 - Only One (보아 커버)",
+     "url": "https://theqoo.net/hot/4447652794",
      "source": "theqoo",
      "source_name": "더쿠"
     },
     {
-     "title": "임영웅보다 더 잘한다고 난리난 현봉식 '거리에서' 라이브 영상 (성시경의 고막남친)",
-     "url": "https://theqoo.net/hot/4447514639",
+     "title": "[2026 SBS 연기대상] '멋진 신세계’ 허남준, 미니시리즈 로맨틱 코미디 남자부문 최우수연기상 수상🎉",
+     "url": "https://theqoo.net/hot/4447719199",
      "source": "theqoo",
      "source_name": "더쿠"
     },
     {
-     "title": "일본인, 중국인들까지 제대로 속아버린 현봉식 & 임영웅의 사기극(?)",
-     "url": "https://theqoo.net/hot/4447880359",
+     "title": "[2026 KBS 연기대상🏆] 대상 - 남궁민, 장혁 (w. 수상소감)",
+     "url": "https://theqoo.net/hot/4447639855",
+     "source": "theqoo",
+     "source_name": "더쿠"
+    },
+    {
+     "title": "[2026 MBC 가요대제전] ATEEZ 우영 X ADP 베일리 - I Need A Girl",
+     "url": "https://theqoo.net/hot/4447587427",
      "source": "theqoo",
      "source_name": "더쿠"
     }
    ],
    "first_seen": "2027-01-01T00:40:19+09:00",
    "unverified": false,
-   "score": 21.16,
-   "id": "i6",
+   "score": 24.42,
+   "id": "i5",
    "trend": {
     "series": [
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     4
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     5
     ],
-    "label": "화제 중",
-    "dir": "flat",
+    "label": "주춤",
+    "dir": "down",
     "hours": "1일째 화제"
    }
   }
@@ -704,101 +540,10 @@
   {
    "key": "theqoo",
    "name": "더쿠",
-   "items": [
-    {
-     "title": "[개늑시2] 말 안 통하는 보호자와 한계 도달한 강형욱",
-     "url": "https://theqoo.net/hot/4448262922",
-     "easy": "보호자와 갈등을 겪는 강형욱 소장",
-     "category": "생활",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "성당 교회 절 다 다녀본 후기",
-     "url": "https://theqoo.net/hot/4448257981",
-     "easy": "성당과 교회, 절을 모두 다녀본 소감",
-     "category": "생활",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "한식이 설사를 유발하는 음식인것 같다는 외국인들",
-     "url": "https://theqoo.net/hot/4448256014",
-     "easy": "한식을 먹고 탈이 난다는 외국인들",
-     "category": "생활",
-     "issue_id": "i2",
-     "hot": true,
-     "comment_count": null
-    },
-    {
-     "title": "구미 밤하늘에 등장한 박정희 얼굴",
-     "url": "https://theqoo.net/hot/4448244997",
-     "easy": "구미 밤하늘에 나타난 박정희 조명",
-     "category": "사회",
-     "issue_id": "i3",
-     "hot": true,
-     "comment_count": null
-    },
-    {
-     "title": "w코리아 1월 별자리운세",
-     "url": "https://theqoo.net/hot/4448244554",
-     "easy": "새해 첫 달 별자리 운세",
-     "category": "생활",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "노래를 너무 잘해서 반응 좋은 '성시경의 고막남친' 임영웅 미니콘서트 무대모음",
-     "url": "https://theqoo.net/hot/4448244521",
-     "easy": "가수 임영웅의 미니콘서트 무대 모음",
-     "category": "문화·연예",
-     "issue_id": "i6",
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "네페 29원",
-     "url": "https://theqoo.net/hot/4448242109",
-     "easy": "네이버페이 포인트 적립 소식",
-     "category": "경제",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "[🩵키엘X더쿠🩵] 17년 연속 수분크림 1위, 키엘 속보습 장벽 크림 체험단 모집",
-     "url": "https://theqoo.net/hot/4448241538",
-     "easy": "수분크림 체험단 모집 안내",
-     "category": "생활",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "네이버페이15원+1원+1원+1원+1원+랜덤 눌러봐👆+🐶👋+10원+눌러눌러 보험랜덤👆+보험랜덤 하나더✌️+👀라이브미리보고1원받기",
-     "url": "https://theqoo.net/hot/4448240039",
-     "easy": "네이버페이 포인트 여러 번 받는 방법",
-     "category": "경제",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "본방으로 보니 더 충격적인 임영웅 & 현봉식 '거리에서' 사기극 (풀버전)",
-     "url": "https://theqoo.net/hot/4448233295",
-     "easy": "가수 임영웅과 배우 현봉식의 무대 영상",
-     "category": "문화·연예",
-     "issue_id": "i6",
-     "hot": false,
-     "comment_count": null
-    }
-   ],
+   "items": [],
    "list_url": "https://theqoo.net/hot",
-   "state": "ok",
-   "status": "20개"
+   "state": "error",
+   "status": "HTTP 403"
   },
   {
    "key": "ruliweb",
@@ -829,9 +574,27 @@
    "name": "인스티즈",
    "items": [
     {
+     "title": "\"남들보다 피부 빨리 늙는다”… 식탁서 치워야 할 '흔한 음식'",
+     "url": "https://www.instiz.net/pt/7942553",
+     "easy": "피부 노화를 촉진하는 식탁 위 흔한 음식",
+     "category": "생활",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "사람 사는거 다 똑같다는 윈터의 인스타 댓글",
+     "url": "https://www.instiz.net/pt/7942508",
+     "easy": "가수 윈터의 공감 가는 인스타그램 댓글",
+     "category": "문화·연예",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
      "title": "AI 비서 예약전화 근황",
      "url": "https://www.instiz.net/pt/7942518",
-     "easy": "인공지능 비서의 예약 전화 기능 최근 상황",
+     "easy": "인공지능 비서의 예약 전화 기능 근황",
      "category": "IT·과학",
      "issue_id": null,
      "hot": false,
@@ -840,7 +603,7 @@
     {
      "title": "네이버가 지금 큰일난 이유",
      "url": "https://www.instiz.net/pt/7942523",
-     "easy": "네이버에 생긴 중요한 변화 소식",
+     "easy": "네이버에 생긴 큰 문제 상황",
      "category": "IT·과학",
      "issue_id": null,
      "hot": false,
@@ -849,8 +612,8 @@
     {
      "title": "마운자로 최대 단점 주사가 개무서움",
      "url": "https://www.instiz.net/name/68321453",
-     "easy": "비만 치료제 주사의 단점",
-     "category": "경제",
+     "easy": "당뇨·비만 치료제 마운자로의 주사 공포",
+     "category": "생활",
      "issue_id": null,
      "hot": false,
      "comment_count": null
@@ -858,7 +621,7 @@
     {
      "title": "충격적이라는 조각 케이크 가격",
      "url": "https://www.instiz.net/pt/7942493",
-     "easy": "비싸게 느껴지는 조각 케이크 가격",
+     "easy": "조각 케이크의 깜짝 놀랄 만한 가격",
      "category": "생활",
      "issue_id": null,
      "hot": false,
@@ -867,7 +630,7 @@
     {
      "title": "리센느 안원잘부 쉬어가기로 한 거 이해된다고 여론 바뀐 이유...jpg",
      "url": "https://www.instiz.net/pt/7942506",
-     "easy": "가수의 활동 휴식에 대한 대중의 반응",
+     "easy": "걸그룹 멤버의 활동 중단 이유에 대한 여론 변화",
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
@@ -876,8 +639,8 @@
     {
      "title": "붐된다는게 이런느낌이구나",
      "url": "https://www.instiz.net/name_enter/101403635",
-     "easy": "인기가 급상승하는 것을 느낀 순간",
-     "category": "문화·연예",
+     "easy": "인기가 급상승하는 것을 체감하는 상황",
+     "category": "생활",
      "issue_id": null,
      "hot": false,
      "comment_count": null
@@ -885,7 +648,7 @@
     {
      "title": "30살 전에 월급만으로 1억 이상 모으는 사람 특징",
      "url": "https://www.instiz.net/pt/7942471",
-     "easy": "젊은 나이에 목돈을 모은 사람들의 특징",
+     "easy": "30세 전에 월급만으로 1억 원 이상 모은 사람들의 공통점",
      "category": "경제",
      "issue_id": null,
      "hot": false,
@@ -894,26 +657,8 @@
     {
      "title": "작년에 공개된 세금 11억 안 내고 한국 사는 외국인",
      "url": "https://www.instiz.net/pt/7942476",
-     "easy": "거액의 세금을 내지 않고 국내에 사는 외국인",
+     "easy": "세금 11억 원을 체납하고 한국에 사는 외국인",
      "category": "사회",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "해리포터 드라마 스네이프역 2순위였던 배우",
-     "url": "https://www.instiz.net/pt/7942462",
-     "easy": "해리포터 드라마 스네이프 역의 다른 후보 배우",
-     "category": "문화·연예",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "사지마비 중 가장 최악이었던 사례",
-     "url": "https://www.instiz.net/pt/7942438",
-     "easy": "건강 관련 안타까운 사례",
-     "category": "생활",
      "issue_id": null,
      "hot": false,
      "comment_count": null
@@ -926,101 +671,192 @@
   {
    "key": "ppomppu",
    "name": "뽐뿌",
-   "items": [],
+   "items": [
+    {
+     "title": "앤트로픽 진짜 미쳤구나",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471537",
+     "easy": "인공지능 기업 앤트로픽의 놀라운 발전",
+     "category": "IT·과학",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "지금보니.. 디램 현물가격도 고정가격도 부질 없었던 이유..",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471557",
+     "easy": "반도체 메모리 가격 변동의 영향 분석",
+     "category": "경제",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "스타필드에서 본 렉스턴 PHEV.jpg",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986445",
+     "easy": "스타필드에서 목격한 새 차량 사진",
+     "category": "생활",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "모델Y 뽐이 오는데 후륜 RWD 윈터타이어가 걸리네요",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986403",
+     "easy": "테슬라 모델Y 구매와 겨울용 타이어 고민",
+     "category": "경제",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "쿨병걸린 둠스데이 루소형제 근황",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=93085",
+     "easy": "영화감독 루소 형제의 최근 근황",
+     "category": "문화·연예",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "고민포럼에 부부들 이야기 보니 참",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239877",
+     "easy": "고민 게시판에 올라온 부부들의 이야기",
+     "category": "사회",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "이란 공습 초읽기 ㄷㄷ",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471564",
+     "easy": "이란의 군사 공격 임박 소식",
+     "category": "정치",
+     "issue_id": "i4",
+     "hot": true,
+     "comment_count": null
+    },
+    {
+     "title": "돌핀 중고차 구입했습니다.",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986409",
+     "easy": "전기차 돌핀 중고 구입 후기",
+     "category": "경제",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "BYD 내부 폭로",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986455",
+     "easy": "자동차 업체 BYD의 내부 폭로 내용",
+     "category": "경제",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "당분간 관망하시길",
+     "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471551",
+     "easy": "당분간 시장 상황을 지켜보라는 조언",
+     "category": "경제",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    }
+   ],
    "list_url": "https://www.ppomppu.co.kr/hot.php",
-   "state": "error",
-   "status": "글 링크를 찾지 못함 (post_pattern 확인 필요)"
+   "state": "ok",
+   "status": "15개"
   },
   {
    "key": "bobaedream",
    "name": "보배드림",
    "items": [
     {
+     "title": "보행자 살리기 캠페인.",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059839",
+     "easy": "보행자 안전을 지키기 위한 캠페인",
+     "category": "사회",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "홍콩 드론쇼.gif",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059842",
+     "easy": "홍콩에서 열린 화려한 드론 쇼",
+     "category": "생활",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "재판 거래",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059846",
+     "easy": "법원의 재판 거래 의혹 관련 내용",
+     "category": "사회",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "신차 사고수리가 필요합니다. 절실하네요 .. 어디에 맡기는게..",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059837",
+     "easy": "사고 난 새 자동차를 믿고 맡길 수리점 문의",
+     "category": "생활",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "전쟁기념관에서의 중국인의 깨달음",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059804",
+     "easy": "전쟁기념관을 방문한 중국인의 깨달음",
+     "category": "사회",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "김장훈 인스타 근황",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059802",
+     "easy": "가수 김장훈의 인스타그램 근황 소식",
+     "category": "문화·연예",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "부모님(아빠)같았던 배려 감사 합니다",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059806",
+     "easy": "부모님 같은 분들의 따뜻한 배려에 대한 감사",
+     "category": "사회",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "체어맨 CM 600S",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059831",
+     "easy": "쌍용자동차 체어맨 차량 소개",
+     "category": "생활",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
+     "title": "중고로 깨끗한 220i 데려왔는데 이상해요.. 봐주세요 ㅠㅠ",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059820",
+     "easy": "중고로 산 BMW 차량의 이상 증상 문의",
+     "category": "생활",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": null
+    },
+    {
      "title": "졸개가 스스로 충신이라잖아 병신들아",
      "url": "https://www.bobaedream.co.kr/view?code=best&No=1059793",
-     "easy": "정치 현안에 대한 비판적 의견",
+     "easy": "정치권의 충성심 논란에 대한 비판",
      "category": "정치",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "이런게 영부인 이었다니...",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059795",
-     "easy": "과거 영부인에 대한 단상",
-     "category": "정치",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "박정희 경제에 대한 대구 경북인들의 착각",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059792",
-     "easy": "박정희 대통령 시절 경제에 대한 생각",
-     "category": "정치",
-     "issue_id": "i3",
-     "hot": true,
-     "comment_count": null
-    },
-    {
-     "title": "윤카 식단중이시네",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059787",
-     "easy": "대통령의 식단 관련 이야기",
-     "category": "정치",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "새누리 \"독재자 박정희라는 말을 외신은 쓰지 말아달라\"",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059780",
-     "easy": "외신 보도 용어에 대한 정당의 요청",
-     "category": "정치",
-     "issue_id": "i3",
-     "hot": true,
-     "comment_count": null
-    },
-    {
-     "title": "요새 시국선언 능지이슈가 오피셜로 밝혀졌네",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059790",
-     "easy": "최근 시국 선언과 관련된 단상",
-     "category": "정치",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "지미카터 \"박정희는 무식했고 무능했으며 북한과 어울리는 사람..",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059774",
-     "easy": "지미 카터 전 대통령의 박정희 전 대통령 회고",
-     "category": "정치",
-     "issue_id": "i3",
-     "hot": true,
-     "comment_count": null
-    },
-    {
-     "title": "과거 판례들 모아 AI로 돌려 보니 밝혀짐",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059769",
-     "easy": "인공지능으로 분석한 과거 판례 결과",
-     "category": "사회",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "조희대 탄핵인용 촉구 서명운동에 참여합시다.",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059759",
-     "easy": "대법원장 탄핵 촉구 서명운동 참여 제안",
-     "category": "사회",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": null
-    },
-    {
-     "title": "1년전 PD수첩이 밝힘 대법관 말 잘들은 사람만",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1059781",
-     "easy": "과거 시사 프로그램에서 다룬 대법관 관련 내용",
-     "category": "사회",
      "issue_id": null,
      "hot": false,
      "comment_count": null
@@ -1043,8 +879,8 @@
    "name": "다음뉴스",
    "items": [],
    "list_url": "https://news.daum.net/",
-   "state": "error",
-   "status": "사이트 접속 실패(ConnectTimeout), 건너뜀"
+   "state": "blocked",
+   "status": "robots.txt가 막고 있어 건너뜀"
   },
   {
    "key": "youtube",
@@ -1057,61 +893,79 @@
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
-     "comment_count": 442
+     "comment_count": 464
     },
     {
      "title": "Mika Nakashima - 눈의 꽃[雪の華] 🎵\"저 가수 입니다🎤\" by 강남 — 동네친구 강나미 [Kangnami]",
      "url": "https://www.youtube.com/watch?v=R9MbxJD_CEU",
-     "easy": "가수로 출연한 방송인 강남의 노래",
+     "easy": "가수 나카시마 미카의 눈의 꽃 노래",
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
-     "comment_count": 747
+     "comment_count": 764
     },
     {
      "title": "기네스북 라이즈 [괴물컵] — PAKA",
      "url": "https://www.youtube.com/watch?v=BzR0rIlBYQg",
-     "easy": "인터넷 방송인의 게임 도전 영상",
+     "easy": "게임 관련 기네스 기록 도전 영상",
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
-     "comment_count": 430
+     "comment_count": 453
+    },
+    {
+     "title": "The last elevator residents — 띠룽 DDIRUNG",
+     "url": "https://www.youtube.com/watch?v=ZZImh_8EM88",
+     "easy": "엘리베이터를 배경으로 한 공포 게임 영상",
+     "category": "문화·연예",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": 0
     },
     {
      "title": "총 500만원 투자 받은 마크 하코런 — 말왕TV",
      "url": "https://www.youtube.com/watch?v=0eJQOMwgUts",
-     "easy": "운동 유튜버의 도전 영상",
+     "easy": "운동 유튜버의 마인크래프트 서버 투자",
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
-     "comment_count": 302
-    },
-    {
-     "title": "[ 불도그 LIVE 생방송 1/1 ] 리니지m + 리니지 클래식 한국복귀 새해복많이 받으세요~! — 불도그",
-     "url": "https://www.youtube.com/watch?v=m8HfcU4AS2g",
-     "easy": "게임 방송인의 새해 인사와 방송",
-     "category": "문화·연예",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": 12
+     "comment_count": 318
     },
     {
      "title": "무조건 \"인간만\" 태워야하는 엘리베이터 게임 ㄷㄷ 왜이리 무섭냐 — 혜안",
      "url": "https://www.youtube.com/watch?v=IJtLer1oBvs",
-     "easy": "무서운 분위기의 엘리베이터 게임 영상",
+     "easy": "인간만 타야 하는 무서운 엘리베이터 게임",
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
-     "comment_count": 740
+     "comment_count": 766
+    },
+    {
+     "title": "[ 불도그 LIVE 생방송 1/1 ] 리니지m + 리니지 클래식 한국복귀 새해복많이 받으세요~! — 불도그",
+     "url": "https://www.youtube.com/watch?v=m8HfcU4AS2g",
+     "easy": "게임 리니지 방송 및 새해 인사",
+     "category": "문화·연예",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": 24
     },
     {
      "title": "날 막지마요 — 랄로",
      "url": "https://www.youtube.com/watch?v=UYJgD8M9IwY",
-     "easy": "인터넷 방송인의 게임 방송 영상",
+     "easy": "인터넷 방송인의 방송 영상",
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
      "comment_count": 525
+    },
+    {
+     "title": "IVE ANYUJIN X ALLDAY PROJECT WOOCHAN - 'Only One' Performance Video — IVE",
+     "url": "https://www.youtube.com/watch?v=xRJx8hF-knQ",
+     "easy": "아이브 안유진의 노래 및 춤 공연 영상",
+     "category": "문화·연예",
+     "issue_id": null,
+     "hot": false,
+     "comment_count": 799
     },
     {
      "title": "어떤 포켓몬이 설정상 제일 강할까?【전설&환상의 포켓몬 설정상 강함 순위】 — 근가놈",
@@ -1120,25 +974,7 @@
      "category": "문화·연예",
      "issue_id": null,
      "hot": false,
-     "comment_count": 837
-    },
-    {
-     "title": "똥 싼악회 — 괴물쥐 유튜브",
-     "url": "https://www.youtube.com/watch?v=h8hc2SlS9xo",
-     "easy": "인터넷 방송인의 게임 방송 영상",
-     "category": "문화·연예",
-     "issue_id": null,
-     "hot": false,
-     "comment_count": 378
-    },
-    {
-     "title": "IVE ANYUJIN X ALLDAY PROJECT WOOCHAN - 'Only One' Performance Video — IVE",
-     "url": "https://www.youtube.com/watch?v=xRJx8hF-knQ",
-     "easy": "아이돌 그룹 멤버들의 합동 공연 영상",
-     "category": "문화·연예",
-     "issue_id": "i1",
-     "hot": true,
-     "comment_count": 743
+     "comment_count": 847
     }
    ],
    "list_url": "https://www.youtube.com/feed/trending",
@@ -1160,30 +996,30 @@
  ],
  "people": [
   {
-   "name": "박정희",
-   "who": "대한민국의 제5–9대 대통령 (1917–1979)",
-   "why": "온라인에서 여러 이야기가 오가며 이름이 자주 오르내려요.",
-   "mentions": 5,
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Park_Chung_Hee_%28%EB%B0%95%EC%A0%95%ED%9D%AC%29_Presidential_Portrait.jpg/330px-Park_Chung_Hee_%28%EB%B0%95%EC%A0%95%ED%9D%AC%29_Presidential_Portrait.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A0%95%ED%9D%AC",
-   "news_used": false
-  },
-  {
-   "name": "문재인",
-   "who": "대한민국의 제19대 대통령",
-   "why": "온라인에서 여러 이야기가 오가며 이름이 자주 오르내려요.",
-   "mentions": 4,
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/President_Moon_Jae_In.jpg/330px-President_Moon_Jae_In.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EC%9E%AC%EC%9D%B8",
-   "news_used": false
-  },
-  {
    "name": "임영웅",
    "who": "대한민국의 가수",
-   "why": "성시경의 고막남친 방송에서 부른 라이브 무대 영상이 화제예요.",
-   "mentions": 3,
+   "why": "KBS '더 시즌즈'에 출연해 자체 최고 시청률을 기록하며 화제예요.",
+   "mentions": 4,
    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Temp_1662384481565.-511956263.jpg/330px-Temp_1662384481565.-511956263.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "wiki": "https://ko.wikipedia.org/wiki/%EC%9E%84%EC%98%81%EC%9B%85",
+   "news_used": false
+  },
+  {
+   "name": "윈터",
+   "who": "대한민국의 가수",
+   "why": "최근 2억 원을 기부한 사실이 알려져 많은 이들의 주목을 받았어요.",
+   "mentions": 3,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Winter_at_Kilian_Paris_event_on_27012026_%284%29_%28cropped%29.png/330px-Winter_at_Kilian_Paris_event_on_27012026_%284%29_%28cropped%29.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "wiki": "https://ko.wikipedia.org/wiki/%EC%9C%88%ED%84%B0_(%EA%B0%80%EC%88%98)",
+   "news_used": false
+  },
+  {
+   "name": "고아라",
+   "who": "대한민국의 배우",
+   "why": "온라인에서 여러 이야기가 오가며 이름이 자주 오르내려요.",
+   "mentions": 2,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Go_Ara_in_Hwarang_Promotion_in_January_2017.png/330px-Go_Ara_in_Hwarang_Promotion_in_January_2017.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "wiki": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%95%84%EB%9D%BC",
    "news_used": false
   }
  ],
